@@ -1,9 +1,9 @@
 cask "paste-it" do
   arch arm: "arm64", intel: "universal"
 
-  version "0.2.11"
-  sha256 arm:   "9dfd54fb043683fb9e423a0e57dd214a34a232b73af0f5ac5fce8762aff669ab",
-         intel: "0d0597b3aa1b4255183a00290dd6dac1add30d2c55ba0e63104aae06c370a120"
+  version "0.2.12"
+  sha256 arm:   "58f4ae76b4e026a17d758855f2a67ff2accc48417b309885aa2976d23747349b",
+         intel: "fcd32f2f5c0fbcf2faf3577318bd1d4eb2f393e289a81f8d1e6840bad5fae6d4"
 
   url "https://github.com/yipeng-git/paste-it/releases/download/mac-v#{version}/PasteIt-#{version}-#{arch}.dmg"
   name "Paste It!"
