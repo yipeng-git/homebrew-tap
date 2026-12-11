@@ -8,11 +8,12 @@ Official [Homebrew](https://brew.sh) Tap for **[Paste It!](https://paste-it.app)
 brew install --cask yipeng-git/tap/paste-it
 ```
 
-Or tap first and then install:
+On Homebrew 7+, if prompted to trust the third-party tap first:
 
 ```sh
 brew tap yipeng-git/tap
-brew install --cask paste-it
+brew trust yipeng-git/tap
+brew install --cask yipeng-git/tap/paste-it
 ```
 
 ## Upgrade & Uninstall
